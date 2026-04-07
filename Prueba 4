@@ -1,0 +1,11 @@
+nombre = input("¿Cuál es tu nombre? ")
+edad = int(input("¿Cuál es tu edad? "))
+
+if edad < 13:
+    print(f"{nombre}, eres Niño")
+elif edad <= 17:
+    print(f"{nombre}, eres Adolescente")
+elif edad <= 64:
+    print(f"{nombre}, eres Adulto")
+else:
+    print(f"{nombre}, eres Anciano")
